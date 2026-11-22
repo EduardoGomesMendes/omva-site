@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>omvaadv — gestão de processos, prazos e clientes para advocacia — Omva</title>
+  <meta name="description" content="O omvaadv organiza o escritório de advocacia: funil de clientes com triagem, processos e prazos, intimações do DJEN, andamentos, agenda com avisos, honorários e portal do cliente. Em acesso antecipado.">
+
+  <!-- Como o link aparece quando alguém compartilha a página no WhatsApp ou em qualquer outro lugar. -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Omva">
+  <meta property="og:url" content="https://omva.com.br/omvaadv/">
+  <meta property="og:title" content="omvaadv — processos, prazos e clientes do escritório num só lugar">
+  <meta property="og:description" content="Funil de clientes, prazos, intimações do DJEN, agenda, honorários e portal do cliente. Acesso antecipado.">
+
+  <link rel="canonical" href="https://omva.com.br/omvaadv/">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/omva.css?v=20261023a">
+
+  <!-- DADOS ESTRUTURADOS: espelham o texto desta página (ver README). Sem "offers": o omvaadv ainda não tem preço público. -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "omvaadv",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Navegador web",
+  "description": "Gestão para escritórios de advocacia: funil de clientes com triagem, processos e prazos, intimações do DJEN, agenda com avisos, honorários e portal do cliente.",
+  "url": "https://omva.com.br/omvaadv/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Omva",
+    "url": "https://omva.com.br/"
+  }
+}
+  </script>
+</head>
+<body class="com-cta-fixo">
+
+  <!-- Todo botão de ação leva ao cadastro do omvaadv. Sem preço nesta página, de propósito: o plano ainda será definido. -->
+
+  <!-- ====================== Cabeçalho ====================== -->
+  <header class="topo">
+    <div class="envoltorio linha centro entre topo__interno gap-3">
+      <a href="/" aria-label="Omva, página inicial">
+        <img class="topo__logo" src="../assets/img/omva-logotipo.svg" alt="Omva">
+      </a>
+
+      <nav class="linha topo__nav" aria-label="Principal">
+        <div class="linha topo__abas">
+          <a class="topo__link" href="/">A Omva</a>
+          <a class="topo__link" href="/omvazap/">omvazap</a>
+          <a class="topo__link" href="/omvalic/">omvalic</a>
+          <a class="topo__link" aria-current="page" href="/omvaadv/">omvaadv</a>
+          <a class="topo__link" href="/duvidas/">Dúvidas</a>
+        </div>
+        <details class="menu menu--entrar" data-menu>
+          <summary class="topo__link menu__titulo">Entrar</summary>
+          <div class="menu__painel menu__painel--direita pilha">
+            <p class="menu__rotulo">Já é cliente? Escolha o sistema</p>
+            <a class="menu__item pilha" href="https://omvazap.omva.com.br">
+              <strong>omvazap</strong>
+              <span class="legenda">Atendimento e vendas no WhatsApp</span>
+            </a>
+            <a class="menu__item pilha" href="https://omvalic.omva.com.br">
+              <strong>omvalic</strong>
+              <span class="legenda">Licitações e análise de editais</span>
+            </a>
+            <a class="menu__item pilha" href="https://omvaadv.omva.com.br">
+              <strong>omvaadv</strong>
+              <span class="legenda">Processos, prazos e clientes da advocacia</span>
+            </a>
+          </div>
+        </details>
+        <a class="botao botao--principal botao--compacto" href="https://omvaadv.omva.com.br/cadastro/">Criar conta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ====================== Hero ====================== -->
+    <section class="hero hero--vagas">
+      <div class="envoltorio linha hero__conteudo quebra empilha">
+
+        <div class="pilha gap-4 hero__texto">
+          <span class="selo-oferta">Acesso antecipado</span>
+          <h1 class="titulo-hero">O escritório inteiro num só lugar: clientes, processos e prazos.</h1>
+          <p class="texto-grande suave">
+            O omvaadv junta o funil de clientes, a triagem do caso, os prazos, as intimações do DJEN, a agenda,
+            os honorários e o portal do cliente. O sistema calcula e avisa; quem confirma cada data fatal é sempre o advogado.
+          </p>
+          <div class="pilha gap-2">
+            <a class="botao botao--principal botao--grande" href="https://omvaadv.omva.com.br/cadastro/">Criar a conta do escritório</a>
+            <p class="texto-apoio">Estamos liberando aos poucos, com acompanhamento da Omva. Valores: fale com a gente.</p>
+          </div>
+        </div>
+
+        <!-- Exemplo ilustrativo: mostra como o prazo é tratado, não é um processo real -->
+        <div class="pilha gap-2" style="align-items:center">
+          <div class="exemplo pilha" role="img" aria-label="Exemplo ilustrativo de prazo: data fatal sugerida pelo sistema, que só vale depois da confirmação do advogado">
+            <div class="pilha gap-1">
+              <span class="legenda">Reclamação trabalhista · prazo de 5 dias úteis</span>
+              <strong class="titulo-card">Data fatal sugerida: sex 27/11/2026</strong>
+            </div>
+            <ul class="pilha gap-2">
+              <li class="linha exemplo__item"><span class="exemplo__caixa" aria-hidden="true"></span><span class="texto">Publicação não conta; a contagem começa no dia seguinte</span></li>
+              <li class="linha exemplo__item"><span class="exemplo__caixa" aria-hidden="true"></span><span class="texto">Fins de semana e feriados do tribunal ficam de fora</span></li>
+              <li class="linha exemplo__item"><span class="exemplo__caixa" aria-hidden="true"></span><span class="texto">Recesso forense (20/12 a 20/01) descontado</span></li>
+            </ul>
+            <p class="texto exemplo__alerta"><strong>Atenção:</strong> o prazo só vale depois que o advogado confirma a data.</p>
+          </div>
+          <p class="legenda">Exemplo ilustrativo do formato do cálculo.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====================== Fatos ====================== -->
+    <section class="secao secao--alt" style="padding-block:40px">
+      <div class="envoltorio linha fatos quebra">
+        <div class="fato pilha">
+          <span class="fato__valor">Advogado confirma</span>
+          <span class="texto-apoio">a data fatal sugerida só vale depois da confirmação, e mostra como foi contada</span>
+        </div>
+        <div class="fato pilha">
+          <span class="fato__valor">DJEN</span>
+          <span class="texto-apoio">intimações do Diário de Justiça Eletrônico Nacional, pelas OABs do escritório</span>
+        </div>
+        <div class="fato pilha">
+          <span class="fato__valor">Dados cifrados</span>
+          <span class="texto-apoio">autenticação em dois fatores obrigatória ao titular e dados sensíveis criptografados</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== A dor ====================== -->
+    <section class="secao">
+      <div class="envoltorio pilha gap-5">
+
+        <div class="pilha gap-3" style="max-width:660px">
+          <p class="olho">O que custa caro</p>
+          <h2 class="titulo-secao">Prazo perdido e cliente sem resposta saem caro para o escritório</h2>
+          <p class="texto-grande suave">
+            Intimação que passa despercebida, data fatal contada de cabeça, planilha de honorários que ninguém atualiza
+            e o cliente ligando para saber como anda o processo. O omvaadv organiza isso num lugar só.
+          </p>
+        </div>
+
+        <div class="linha contraste quebra">
+
+          <div class="pilha contraste__lado">
+            <h3 class="titulo-card">Sem o omvaadv</h3>
+            <ul class="pilha gap-2">
+              <li class="linha gap-2"><span class="contraste__marca contraste__marca--nao" aria-hidden="true">✕</span><span class="texto">Intimações conferidas à mão, tribunal por tribunal</span></li>
+              <li class="linha gap-2"><span class="contraste__marca contraste__marca--nao" aria-hidden="true">✕</span><span class="texto">Prazo contado no calendário, sem registro de como foi feito</span></li>
+              <li class="linha gap-2"><span class="contraste__marca contraste__marca--nao" aria-hidden="true">✕</span><span class="texto">Honorários e parcelas espalhados em planilhas</span></li>
+              <li class="linha gap-2"><span class="contraste__marca contraste__marca--nao" aria-hidden="true">✕</span><span class="texto">Cliente liga ou escreve só para saber o andamento</span></li>
+            </ul>
+          </div>
+
+          <div class="pilha contraste__lado contraste__lado--com">
+            <h3 class="titulo-card">Com o omvaadv</h3>
+            <ul class="pilha gap-2">
+              <li class="linha gap-2"><span class="contraste__marca contraste__marca--sim" aria-hidden="true">✓</span><span class="texto">Intimações do DJEN chegam sozinhas, ligadas ao processo</span></li>
+              <li class="linha gap-2"><span class="contraste__marca contraste__marca--sim" aria-hidden="true">✓</span><span class="texto">Prazo calculado com feriados e recesso, e conferido por um advogado</span></li>
+              <li class="linha gap-2"><span class="contraste__marca contraste__marca--sim" aria-hidden="true">✓</span><span class="texto">Contratos, parcelas e êxito acompanhados em uma tela</span></li>
+              <li class="linha gap-2"><span class="contraste__marca contraste__marca--sim" aria-hidden="true">✓</span><span class="texto">Portal em que o cliente consulta o que o escritório liberar</span></li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== Veja por dentro ====================== -->
+    <section class="secao" id="por-dentro">
+      <div class="envoltorio pilha gap-5">
+        <div class="pilha gap-3 cabecalho-secao">
+          <p class="olho">omvaadv · veja por dentro</p>
+          <h2 class="titulo-secao">É assim que o seu escritório vai ficar</h2>
+          <p class="texto-grande suave">
+            Telas reais do sistema, com dados de um escritório fictício. Clique em qualquer uma para ver em tamanho maior.
+          </p>
+        </div>
+
+        <div class="linha galeria quebra">
+          <figure class="galeria__item pilha">
+            <a href="../assets/img/omvaadv-funil.webp" target="_blank" rel="noopener">
+              <img src="../assets/img/omvaadv-funil.webp" width="2040" height="1200" loading="lazy" alt="Tela do omvaadv: clientes no funil, com a fila de triagens em andamento">
+            </a>
+            <figcaption class="pilha gap-1">
+              <h3 class="titulo-card">Clientes no funil, com a triagem do caso</h3>
+              <p class="texto-apoio">Do primeiro contato ao contrato, e a fila de triagens com o que é urgente em destaque.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="galeria__item pilha">
+            <a href="../assets/img/omvaadv-processo.webp" target="_blank" rel="noopener">
+              <img src="../assets/img/omvaadv-processo.webp" width="2040" height="1305" loading="lazy" alt="Tela do omvaadv: processo com prazo calculado e o passo a passo de como foi contado">
+            </a>
+            <figcaption class="pilha gap-1">
+              <h3 class="titulo-card">Prazo calculado, e explicado dia a dia</h3>
+              <p class="texto-apoio">Fins de semana, feriados e recesso à vista. A data fatal só vale quando o advogado confirma.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="galeria__item pilha">
+            <a href="../assets/img/omvaadv-intimacoes.webp" target="_blank" rel="noopener">
+              <img src="../assets/img/omvaadv-intimacoes.webp" width="2040" height="1350" loading="lazy" style="aspect-ratio:2040 / 930" alt="Tela do omvaadv: intimações do DJEN pelas OABs monitoradas">
+            </a>
+            <figcaption class="pilha gap-1">
+              <h3 class="titulo-card">Intimações do DJEN, pelas OABs do escritório</h3>
+              <p class="texto-apoio">Cada intimação aparece ligada ao processo, ou avisa que o processo ainda não está cadastrado.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="galeria__item pilha">
+            <a href="../assets/img/omvaadv-agenda.webp" target="_blank" rel="noopener">
+              <img src="../assets/img/omvaadv-agenda.webp" width="2040" height="1110" loading="lazy" alt="Tela do omvaadv: agenda do mês com prazos, audiências e tarefas">
+            </a>
+            <figcaption class="pilha gap-1">
+              <h3 class="titulo-card">Agenda com prazos, audiências e tarefas</h3>
+              <p class="texto-apoio">Visão por mês, semana ou lista, com avisos antes de cada compromisso.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="galeria__item pilha">
+            <a href="../assets/img/omvaadv-financeiro.webp" target="_blank" rel="noopener">
+              <img src="../assets/img/omvaadv-financeiro.webp" width="2040" height="840" loading="lazy" style="aspect-ratio:2040 / 840" alt="Tela do omvaadv: financeiro com o esperado, o recebido e as parcelas vencidas do mês">
+            </a>
+            <figcaption class="pilha gap-1">
+              <h3 class="titulo-card">Honorários: esperado, recebido e vencido</h3>
+              <p class="texto-apoio">Parcelas por mês, pagamento parcial e honorário de êxito com o percentual combinado.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="galeria__item pilha">
+            <a href="../assets/img/omvaadv-portal.webp" target="_blank" rel="noopener">
+              <img src="../assets/img/omvaadv-portal.webp" width="2040" height="840" loading="lazy" style="aspect-ratio:2040 / 840" alt="Tela do portal do cliente do omvaadv: processos, próximas audiências e honorários">
+            </a>
+            <figcaption class="pilha gap-1">
+              <h3 class="titulo-card">Portal do cliente, só com o que você liberar</h3>
+              <p class="texto-apoio">O cliente consulta processos, audiências e honorários, sem precisar ligar para o escritório.</p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <p class="texto-apoio">
+          Todos os dados das telas são de exemplo (um escritório e clientes fictícios).
+        </p>
+        <div class="linha gap-3 quebra">
+          <a class="botao botao--principal botao--grande" href="https://omvaadv.omva.com.br/cadastro/">Criar a conta do escritório</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== O que funciona hoje ====================== -->
+    <section class="secao secao--alt" id="funcoes">
+      <div class="envoltorio pilha gap-5">
+
+        <div class="pilha gap-3" style="max-width:660px">
+          <p class="olho">omvaadv · o que já funciona</p>
+          <h2 class="titulo-secao">Da primeira conversa ao honorário recebido</h2>
+          <p class="texto-grande suave">
+            Estas funções já rodam no sistema. Por estar em acesso antecipado, ele evolui com o que os
+            primeiros escritórios pedem.
+          </p>
+        </div>
+
+        <div class="linha cards quebra">
+
+          <article class="card pilha">
+            <span class="selo-icone" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="5" height="18" rx="1"></rect><rect x="10" y="3" width="5" height="12" rx="1"></rect><rect x="17" y="3" width="4" height="8" rx="1"></rect>
+              </svg>
+            </span>
+            <h3 class="titulo-card">Funil de clientes e triagem</h3>
+            <p class="texto suave">
+              Do lead ao contrato, com origem e contato. Antes de virar processo, o cliente passa pela triagem: a demanda, a estratégia e o tribunal. Só o advogado grava a estratégia e decide, e o processo nasce já preenchido.
+            </p>
+          </article>
+
+          <article class="card pilha">
+            <span class="selo-icone" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path>
+              </svg>
+            </span>
+            <h3 class="titulo-card">Prazos com a conta à vista</h3>
+            <p class="texto suave">
+              Dias úteis ou corridos, feriados do tribunal e recesso forense descontados. O sistema mostra como contou, dia a dia, e sugere a data fatal. Ela só vale depois que o advogado confirma, e pode ser reaberta para correção.
+            </p>
+          </article>
+
+          <article class="card pilha">
+            <span class="selo-icone" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"></path><path d="M14 3v5h5"></path><path d="M9 13h6M9 17h4"></path>
+              </svg>
+            </span>
+            <h3 class="titulo-card">Intimações do DJEN</h3>
+            <p class="texto suave">
+              O sistema consulta o Diário de Justiça Eletrônico Nacional pelas OABs que o escritório cadastrar (com autorização do advogado) e traz o que for dirigido a elas. A publicação presumida e as menções de prazo no texto são sugestões a conferir.
+            </p>
+          </article>
+
+          <article class="card pilha">
+            <span class="selo-icone" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path>
+              </svg>
+            </span>
+            <h3 class="titulo-card">Andamentos pelo DataJud</h3>
+            <p class="texto suave">
+              Os movimentos dos processos cadastrados entram no histórico, nas bases públicas do CNJ, quando o tribunal os disponibiliza. É um complemento: não substitui o acompanhamento no sistema do tribunal.
+            </p>
+          </article>
+
+          <article class="card pilha">
+            <span class="selo-icone" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path>
+              </svg>
+            </span>
+            <h3 class="titulo-card">Agenda e avisos</h3>
+            <p class="texto suave">
+              Prazos, audiências e tarefas num calendário por mês, semana ou lista. Os avisos chegam por e-mail e, se o escritório ligar, pelo WhatsApp, com preferências por pessoa. Dá para assinar a agenda no Google Agenda ou no celular por link.
+            </p>
+          </article>
+
+          <article class="card pilha">
+            <span class="selo-icone" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="2" x2="12" y2="22"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+              </svg>
+            </span>
+            <h3 class="titulo-card">Honorários e êxito</h3>
+            <p class="texto suave">
+              Contratos, parcelas, pagamento parcial, estorno e fechamento do mês. No honorário de êxito, cadastre o percentual combinado sobre o valor da causa: o valor é uma estimativa até o advogado informar o apurado, depois da decisão do juiz.
+            </p>
+          </article>
+
+          <article class="card pilha">
+            <span class="selo-icone" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 8v13H3V8"></path><path d="M1 3h22v5H1z"></path><path d="M10 12h4"></path>
+              </svg>
+            </span>
+            <h3 class="titulo-card">Cliente que troca de escritório</h3>
+            <p class="texto suave">
+              O cliente chega com processos em andamento? Cole os números (até 50 por vez) no perfil dele: todos são cadastrados, com a tarefa opcional de habilitação nos autos. Pesquisar por nome ou CPF nos tribunais não é possível, então o número vem do cliente ou do tribunal.
+            </p>
+          </article>
+
+          <article class="card pilha">
+            <span class="selo-icone" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.9"></path><path d="M16 3.1a4 4 0 0 1 0 7.8"></path>
+              </svg>
+            </span>
+            <h3 class="titulo-card">Portal do cliente</h3>
+            <p class="texto suave">
+              O cliente entra com e-mail e código e vê só o que o escritório liberou: andamentos, documentos, audiências e honorários. É só consulta, no mesmo endereço do sistema.
+            </p>
+          </article>
+
+          <article class="card pilha">
+            <span class="selo-icone" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </span>
+            <h3 class="titulo-card">WhatsApp do escritório</h3>
+            <p class="texto suave">
+              Para os avisos, conecte o número do escritório por QR Code ou pela API oficial da Meta. Cada escritório escolhe o caminho que prefere.
+            </p>
+          </article>
+
+          <article class="card pilha">
+            <span class="selo-icone" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="M9 12l2 2 4-4"></path>
+              </svg>
+            </span>
+            <h3 class="titulo-card">Equipe com perfis de acesso</h3>
+            <p class="texto suave">
+              Titular, advogado, secretaria e estagiário, cada um com o que pode ver e fazer. A regra de acesso é aplicada no servidor, e o que cada pessoa faz fica registrado.
+            </p>
+          </article>
+
+          <article class="card pilha">
+            <span class="selo-icone" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </span>
+            <h3 class="titulo-card">Segurança e LGPD</h3>
+            <p class="texto suave">
+              Dados de cada escritório separados dos demais, informações sensíveis cifradas, autenticação em dois fatores obrigatória ao titular, anexos cifrados e lixeira antes de apagar de vez.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== Para quem é ====================== -->
+    <section class="secao">
+      <div class="envoltorio pilha gap-5">
+
+        <div class="pilha gap-3" style="max-width:660px">
+          <p class="olho">Para quem é</p>
+          <h2 class="titulo-secao">Escritórios de advocacia, do advogado autônomo à equipe</h2>
+          <p class="texto-grande suave">
+            Quem acompanha processos em vários tribunais, precisa de controle de prazos e quer o cliente bem
+            informado sem gastar o dia respondendo a mesma pergunta.
+          </p>
+        </div>
+
+        <div class="linha cards quebra">
+          <article class="card card--limpo pilha gap-2">
+            <span class="numero">01</span>
+            <h3 class="titulo-card">Crie a conta do escritório</h3>
+            <p class="texto suave">
+              Informe os dados do escritório e confirme o e-mail. O titular ativa a autenticação em dois fatores logo no primeiro acesso.
+            </p>
+          </article>
+
+          <article class="card card--limpo pilha gap-2">
+            <span class="numero">02</span>
+            <h3 class="titulo-card">Cadastre clientes, OABs e processos</h3>
+            <p class="texto suave">
+              Traga os clientes e os números dos processos (um a um ou em lote) e cadastre as OABs para receber as intimações.
+            </p>
+          </article>
+
+          <article class="card card--limpo pilha gap-2">
+            <span class="numero">03</span>
+            <h3 class="titulo-card">Confira os prazos e conte o que faltou</h3>
+            <p class="texto suave">
+              Use com os casos reais do escritório, confirme as datas fatais e nos diga o que ajudou e o que você sentiu falta.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== Acesso antecipado / valores ====================== -->
+    <section class="secao secao--alt" id="acesso">
+      <div class="envoltorio chamada pilha">
+        <p class="olho">Acesso antecipado</p>
+        <h2 class="titulo-secao">Valores e condições: fale com a Omva</h2>
+        <p class="texto-grande suave" style="max-width:600px">
+          O omvaadv está em acesso antecipado e o plano ainda está sendo definido com os primeiros escritórios.
+          Crie a conta para conhecer o sistema ou fale com a gente sobre as condições.
+        </p>
+        <div class="linha gap-3 quebra" style="justify-content:center">
+          <a class="botao botao--principal botao--grande" href="https://omvaadv.omva.com.br/cadastro/">Criar a conta do escritório</a>
+          <a class="botao botao--secundario" href="https://wa.me/555121601745?text=Quero%20conhecer%20o%20omvaadv" rel="noopener">Falar pelo WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== Dúvidas ====================== -->
+    <section class="secao" id="duvidas">
+      <div class="envoltorio chamada pilha">
+        <h2 class="titulo-secao">Ficou com alguma dúvida?</h2>
+        <p class="texto-grande suave" style="max-width:520px">
+          Como os prazos são calculados, de onde vêm as intimações, o que o sistema não substitui e como os dados são protegidos: as respostas estão numa página só.
+        </p>
+        <div class="linha gap-3 quebra" style="justify-content:center">
+          <a class="botao botao--secundario" href="/duvidas/#omvaadv">Ver as dúvidas sobre o omvaadv</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Botão flutuante: o mesmo caminho de contato, sempre à mão enquanto rola a página. -->
+  <a class="whats-flutuante" href="https://wa.me/555121601745?text=Quero%20conhecer%20o%20omvaadv" rel="noopener" aria-label="Falar pelo WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.83 14.24c-.25.7-1.24 1.28-1.98 1.44-.53.11-1.22.2-3.53-.76-2.96-1.22-4.87-4.22-5.02-4.42-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.53.25.6.85 2.08.92 2.23.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.4-.44.53-.15.15-.3.32-.13.62.17.3.75 1.25 1.62 2.02 1.12.99 2.06 1.3 2.36 1.45.3.15.48.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.68-.15.28.1 1.78.84 2.08.99.3.15.5.22.58.35.07.13.07.75-.18 1.45Z"/>
+    </svg>
+  </a>
+
+  <!-- Barra fixa no celular: o caminho de conversão nunca sai da tela. -->
+  <div class="cta-fixo">
+    <a class="botao botao--principal botao--grande" href="https://omvaadv.omva.com.br/cadastro/">Criar a conta do escritório</a>
+  </div>
+
+  <!-- ====================== Rodapé ====================== -->
+  <footer class="rodape">
+    <div class="envoltorio">
+      <div class="rodape__topo">
+        <div class="rodape__marca">
+          <img class="rodape__logo" src="../assets/img/omva-logotipo.svg" alt="Omva">
+          <p class="texto-apoio">Atendimento contínuo, sempre.</p>
+        </div>
+
+        <nav class="rodape__colunas" aria-label="Rodapé">
+          <div class="rodape__coluna">
+            <span class="rodape__titulo">Produtos</span>
+            <a class="topo__link" href="/omvazap/">omvazap</a>
+            <a class="topo__link" href="/omvalic/">omvalic</a>
+            <a class="topo__link" href="/omvaadv/">omvaadv</a>
+          </div>
+          <div class="rodape__coluna">
+            <span class="rodape__titulo">Omva</span>
+            <a class="topo__link" href="/duvidas/">Dúvidas</a>
+            <a class="topo__link" href="/privacidade/">Privacidade</a>
+            <a class="topo__link" href="/termos/">Termos de uso</a>
+          </div>
+          <div class="rodape__coluna">
+            <span class="rodape__titulo">Contato</span>
+            <a class="topo__link" href="https://wa.me/555121601745" rel="noopener">WhatsApp (51) 2160-1745</a>
+            <a class="topo__link" href="mailto:contato@omva.com.br">contato@omva.com.br</a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="rodape__base">
+        <p class="texto-apoio">OMVA ATENDIMENTO CONTINUO LTDA · CNPJ 69.724.570/0001-20<br>Avenida Cristóvão Colombo, 2144, sala 408, 3º andar · Floresta · Porto Alegre/RS · CEP 90560-001</p>
+        <p class="texto-apoio">© 2026 Omva<br>Contamos visitas de forma anônima, sem cookies.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Menus (Entrar): fecham ao clicar fora, em um link ou com Esc. -->
+  <script>
+    (function () {
+      var menus = Array.prototype.slice.call(document.querySelectorAll('[data-menu]'));
+      if (!menus.length) return;
+      document.addEventListener('click', function (e) {
+        menus.forEach(function (m) { if (!m.contains(e.target)) m.open = false; });
+      });
+      menus.forEach(function (m) {
+        m.addEventListener('click', function (e) { if (e.target.closest('a')) m.open = false; });
+        m.addEventListener('toggle', function () {
+          if (m.open) menus.forEach(function (outro) { if (outro !== m) outro.open = false; });
+        });
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') menus.forEach(function (m) { m.open = false; });
+      });
+    })();
+  </script>
+
+  <script src="../assets/js/omva.js" defer></script>
+</body>
+</html>

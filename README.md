@@ -15,9 +15,10 @@ abrir o `index.html` no navegador já mostra o site exatamente como ele fica no 
 ```
 index.html                      A Omva (a empresa: missão, visão, valores e a porta para os produtos)
 omvazap/index.html              página do omvazap (recursos, planos, segurança)
-duvidas/index.html              dúvidas dos dois produtos (omvazap e omvalic)
+duvidas/index.html              dúvidas dos produtos (omvazap, omvalic e omvaadv)
 vagas/index.html                página desativada: só redireciona para /omvazap/ (links antigos do Instagram)
 omvalic/index.html              página do segundo produto (licitações + resumo de edital por IA)
+omvaadv/index.html              página do omvaadv (advocacia), em acesso antecipado, sem preço
 favicon.svg                     ícone da marca
 assets/css/omva.css             tokens da marca + estilos
 assets/img/omva-logotipo.svg    lockup (ícone + wordmark)
@@ -80,3 +81,13 @@ mantendo a estrutura de pastas.
 
 O **omvazap** é o produto, e vive em outro repositório e outro servidor
 (`omvazap.omva.com.br`). Este site só aponta para ele; não compartilham código.
+
+## Página do omvaadv
+
+Estado do produto: **acesso antecipado**, sem preço público. Todo botão de ação leva ao cadastro
+(`https://omvaadv.omva.com.br/cadastro/`) e a seção "Valores e condições" manda falar com a Omva. O JSON-LD
+`SoftwareApplication` **não tem `offers`** de propósito: quando houver plano e preço, acrescente a seção Planos,
+os `offers` e a pergunta de preço no FAQ (e tire o selo "Acesso antecipado"). As telas em `assets/img/omvaadv-*.webp`
+são de um escritório fictício. O FAQ do omvaadv (`duvidas/#omvaadv`) não entra no JSON-LD, como o do omvalic.
+O texto promete só o que o sistema faz: a data fatal é sempre confirmada pelo advogado. Os textos jurídicos
+(`privacidade/` e `termos/`) **ainda não citam o omvaadv** e precisam de revisão por advogado antes de o produto sair do acesso antecipado.
