@@ -85,7 +85,7 @@ O **omvazap** é o produto, e vive em outro repositório e outro servidor
 ## Página do omvaadv
 
 Estado do produto: **teste grátis de 14 dias, com preço público desde 2026-12-13** (Solo R$ 79 e Escritório R$ 189; extras R$ 29 por usuário e R$ 39 por OAB; anual com 2 meses grátis). Todo botão de ação leva ao cadastro
-(`https://omvaadv.omva.com.br/cadastro/`); o WhatsApp usa a origem `#SITEADV`. A seção `#planos`, os `offers` do JSON-LD e a pergunta de preço do FAQ têm de andar juntos: mudou um, mude os três. A forma de pagamento ainda não existe no produto, por isso o texto diz que é combinada ao fim do teste. As telas em `assets/img/omvaadv-*.webp`
+(`https://omvaadv.omva.com.br/cadastro/`); o WhatsApp usa a origem `#SITEADV`. A seção `#planos`, os `offers` do JSON-LD e a pergunta de preço do FAQ têm de andar juntos: mudou um, mude os três. O pagamento é online pelo Asaas (Pix, boleto ou cartão), na tela Assinatura do próprio omvaadv, desde 2026-12-13. As telas em `assets/img/omvaadv-*.webp`
 são de um escritório fictício. O FAQ do omvaadv (`duvidas/#omvaadv`) não entra no JSON-LD, como o do omvalic.
 O texto promete só o que o sistema faz: a data fatal é sempre confirmada pelo advogado. Os textos jurídicos
 (`privacidade/` e `termos/`) citam o omvaadv desde 2026-12-13 (Anthropic, Escavador, DJEN/DataJud, sigilo, prazo confirmado pelo advogado), mas **ainda precisam de revisão por advogado**.
