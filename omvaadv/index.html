@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>omvaadv — gestão de processos, prazos e clientes para advocacia — Omva</title>
-  <meta name="description" content="O omvaadv organiza o escritório de advocacia: funil de clientes com triagem, processos e prazos, intimações do DJEN, andamentos, agenda com avisos, honorários e portal do cliente. Em acesso antecipado.">
+  <meta name="description" content="O omvaadv organiza o escritório de advocacia: funil de clientes com triagem, processos e prazos, intimações do DJEN, andamentos, agenda com avisos, honorários e portal do cliente. Teste grátis por 14 dias, a partir de R$ 79 por mês.">
 
   <!-- Como o link aparece quando alguém compartilha a página no WhatsApp ou em qualquer outro lugar. -->
   <meta property="og:type" content="website">
@@ -12,7 +12,7 @@
   <meta property="og:site_name" content="Omva">
   <meta property="og:url" content="https://omva.com.br/omvaadv/">
   <meta property="og:title" content="omvaadv — processos, prazos e clientes do escritório num só lugar">
-  <meta property="og:description" content="Funil de clientes, prazos, intimações do DJEN, agenda, honorários e portal do cliente. Acesso antecipado.">
+  <meta property="og:description" content="Funil de clientes, prazos, intimações do DJEN, agenda, honorários e portal do cliente. Teste grátis por 14 dias.">
 
   <link rel="canonical" href="https://omva.com.br/omvaadv/">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -21,7 +21,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/omva.css?v=20261023a">
 
-  <!-- DADOS ESTRUTURADOS: espelham o texto desta página (ver README). Sem "offers": o omvaadv ainda não tem preço público. -->
+  <!-- DADOS ESTRUTURADOS: espelham o texto desta página (ver README). Os offers espelham a seção Planos. -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -31,6 +31,10 @@
   "operatingSystem": "Navegador web",
   "description": "Gestão para escritórios de advocacia: funil de clientes com triagem, processos e prazos, intimações do DJEN, agenda com avisos, honorários e portal do cliente.",
   "url": "https://omva.com.br/omvaadv/",
+  "offers": [
+    { "@type": "Offer", "name": "Solo", "price": "79.00", "priceCurrency": "BRL", "url": "https://omva.com.br/omvaadv/#planos" },
+    { "@type": "Offer", "name": "Escritório", "price": "189.00", "priceCurrency": "BRL", "url": "https://omva.com.br/omvaadv/#planos" }
+  ],
   "publisher": {
     "@type": "Organization",
     "name": "Omva",
@@ -41,7 +45,7 @@
 </head>
 <body class="com-cta-fixo">
 
-  <!-- Todo botão de ação leva ao cadastro do omvaadv. Sem preço nesta página, de propósito: o plano ainda será definido. -->
+  <!-- Todo botão de ação leva ao cadastro do omvaadv (teste grátis por 14 dias). Preços confirmados em 2026-12-13: Solo R$ 79 e Escritório R$ 189. -->
 
   <!-- ====================== Cabeçalho ====================== -->
   <header class="topo">
@@ -88,7 +92,7 @@
       <div class="envoltorio linha hero__conteudo quebra empilha">
 
         <div class="pilha gap-4 hero__texto">
-          <span class="selo-oferta">Acesso antecipado</span>
+          <span class="selo-oferta">Teste grátis por 14 dias</span>
           <h1 class="titulo-hero">O escritório inteiro num só lugar: clientes, processos e prazos.</h1>
           <p class="texto-grande suave">
             O omvaadv junta o funil de clientes, a triagem do caso, os prazos, as intimações do DJEN, a agenda,
@@ -96,7 +100,7 @@
           </p>
           <div class="pilha gap-2">
             <a class="botao botao--principal botao--grande" href="https://omvaadv.omva.com.br/cadastro/">Criar a conta do escritório</a>
-            <p class="texto-apoio">Estamos liberando aos poucos, com acompanhamento da Omva. Valores: fale com a gente.</p>
+            <p class="texto-apoio">Sem cartão de crédito. Planos a partir de R$ 79 por mês.</p>
           </div>
         </div>
 
@@ -267,7 +271,7 @@
           <p class="olho">omvaadv · o que já funciona</p>
           <h2 class="titulo-secao">Da primeira conversa ao honorário recebido</h2>
           <p class="texto-grande suave">
-            Estas funções já rodam no sistema. Por estar em acesso antecipado, ele evolui com o que os
+            Estas funções já rodam no sistema. Por ser um produto novo, ele evolui com o que os
             primeiros escritórios pedem.
           </p>
         </div>
@@ -451,18 +455,58 @@
       </div>
     </section>
 
-    <!-- ====================== Acesso antecipado / valores ====================== -->
-    <section class="secao secao--alt" id="acesso">
-      <div class="envoltorio chamada pilha">
-        <p class="olho">Acesso antecipado</p>
-        <h2 class="titulo-secao">Valores e condições: fale com a Omva</h2>
-        <p class="texto-grande suave" style="max-width:600px">
-          O omvaadv está em acesso antecipado e o plano ainda está sendo definido com os primeiros escritórios.
-          Crie a conta para conhecer o sistema ou fale com a gente sobre as condições.
+    <!-- ====================== Planos ====================== -->
+    <section class="secao secao--alt" id="planos">
+      <div class="envoltorio pilha gap-5">
+        <div class="pilha gap-3 cabecalho-secao">
+          <p class="olho">Planos do omvaadv</p>
+          <h2 class="titulo-secao">Dois planos, as mesmas funções de gestão</h2>
+          <p class="texto-grande suave">
+            O plano muda pelo número de pessoas, de OABs monitoradas e pelo espaço de documentos. Todo escritório começa com
+            14 dias de teste grátis, sem cartão de crédito. Ao fim do teste, combinamos com você o plano e a forma de pagamento.
+            Sem fidelidade e sem taxa de ativação.
+          </p>
+        </div>
+
+        <div class="linha cards quebra">
+          <article class="card pilha plano">
+            <h3 class="titulo-card">Solo</h3>
+            <p class="texto-apoio">Para o advogado que atende sozinho</p>
+            <p class="preco linha"><span class="preco__valor">R$ 79</span><span class="preco__periodo">/mês</span></p>
+            <p class="texto-apoio">ou R$ 790 por ano (2 meses grátis)</p>
+            <ul class="pilha gap-2 plano__lista">
+              <li class="linha gap-2"><span class="plano__check" aria-hidden="true">✓</span><span class="texto">1 usuário</span></li>
+              <li class="linha gap-2"><span class="plano__check" aria-hidden="true">✓</span><span class="texto">1 OAB monitorada no DJEN</span></li>
+              <li class="linha gap-2"><span class="plano__check" aria-hidden="true">✓</span><span class="texto">5 GB de documentos</span></li>
+              <li class="linha gap-2"><span class="plano__check" aria-hidden="true">✓</span><span class="texto">Clientes, processos, prazos, intimações, agenda e honorários</span></li>
+            </ul>
+            <a class="botao botao--secundario" href="https://omvaadv.omva.com.br/cadastro/">Testar grátis por 14 dias</a>
+          </article>
+
+          <article class="card pilha plano plano--recomendado">
+            <span class="plano__selo">Recomendado para quem tem equipe</span>
+            <h3 class="titulo-card">Escritório</h3>
+            <p class="texto-apoio">Para a equipe de até 5 pessoas</p>
+            <p class="preco linha"><span class="preco__valor">R$ 189</span><span class="preco__periodo">/mês</span></p>
+            <p class="texto-apoio">ou R$ 1.890 por ano (2 meses grátis)</p>
+            <ul class="pilha gap-2 plano__lista">
+              <li class="linha gap-2"><span class="plano__check" aria-hidden="true">✓</span><span class="texto">Até 5 usuários</span></li>
+              <li class="linha gap-2"><span class="plano__check" aria-hidden="true">✓</span><span class="texto">Até 3 OABs monitoradas</span></li>
+              <li class="linha gap-2"><span class="plano__check" aria-hidden="true">✓</span><span class="texto">20 GB de documentos</span></li>
+              <li class="linha gap-2"><span class="plano__check" aria-hidden="true">✓</span><span class="texto">Tudo do Solo</span></li>
+              <li class="linha gap-2"><span class="plano__check" aria-hidden="true">✓</span><span class="texto">Portal do cliente</span></li>
+            </ul>
+            <a class="botao botao--principal" href="https://omvaadv.omva.com.br/cadastro/">Testar grátis por 14 dias</a>
+          </article>
+        </div>
+
+        <p class="texto-apoio">
+          Precisa de mais? Cada usuário extra custa R$ 29 por mês e cada OAB extra, R$ 39 por mês. Processos, clientes e prazos
+          são ilimitados nos dois planos.
         </p>
         <div class="linha gap-3 quebra" style="justify-content:center">
           <a class="botao botao--principal botao--grande" href="https://omvaadv.omva.com.br/cadastro/">Criar a conta do escritório</a>
-          <a class="botao botao--secundario" href="https://wa.me/555121601745?text=Quero%20conhecer%20o%20omvaadv" rel="noopener">Falar pelo WhatsApp</a>
+          <a class="botao botao--secundario" href="https://wa.me/555121601745?text=Quero%20testar%20o%20omvaadv%20gr%C3%A1tis%20(%23SITEADV)" rel="noopener">Falar pelo WhatsApp</a>
         </div>
       </div>
     </section>
@@ -483,7 +527,7 @@
   </main>
 
   <!-- Botão flutuante: o mesmo caminho de contato, sempre à mão enquanto rola a página. -->
-  <a class="whats-flutuante" href="https://wa.me/555121601745?text=Quero%20conhecer%20o%20omvaadv" rel="noopener" aria-label="Falar pelo WhatsApp">
+  <a class="whats-flutuante" href="https://wa.me/555121601745?text=Quero%20testar%20o%20omvaadv%20gr%C3%A1tis%20(%23SITEADV)" rel="noopener" aria-label="Testar grátis pelo WhatsApp">
     <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
       <path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.83 14.24c-.25.7-1.24 1.28-1.98 1.44-.53.11-1.22.2-3.53-.76-2.96-1.22-4.87-4.22-5.02-4.42-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.53.25.6.85 2.08.92 2.23.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.4-.44.53-.15.15-.3.32-.13.62.17.3.75 1.25 1.62 2.02 1.12.99 2.06 1.3 2.36 1.45.3.15.48.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.68-.15.28.1 1.78.84 2.08.99.3.15.5.22.58.35.07.13.07.75-.18 1.45Z"/>
     </svg>

@@ -84,10 +84,8 @@ O **omvazap** é o produto, e vive em outro repositório e outro servidor
 
 ## Página do omvaadv
 
-Estado do produto: **acesso antecipado**, sem preço público. Todo botão de ação leva ao cadastro
-(`https://omvaadv.omva.com.br/cadastro/`) e a seção "Valores e condições" manda falar com a Omva. O JSON-LD
-`SoftwareApplication` **não tem `offers`** de propósito: quando houver plano e preço, acrescente a seção Planos,
-os `offers` e a pergunta de preço no FAQ (e tire o selo "Acesso antecipado"). As telas em `assets/img/omvaadv-*.webp`
+Estado do produto: **teste grátis de 14 dias, com preço público desde 2026-12-13** (Solo R$ 79 e Escritório R$ 189; extras R$ 29 por usuário e R$ 39 por OAB; anual com 2 meses grátis). Todo botão de ação leva ao cadastro
+(`https://omvaadv.omva.com.br/cadastro/`); o WhatsApp usa a origem `#SITEADV`. A seção `#planos`, os `offers` do JSON-LD e a pergunta de preço do FAQ têm de andar juntos: mudou um, mude os três. A forma de pagamento ainda não existe no produto, por isso o texto diz que é combinada ao fim do teste. As telas em `assets/img/omvaadv-*.webp`
 são de um escritório fictício. O FAQ do omvaadv (`duvidas/#omvaadv`) não entra no JSON-LD, como o do omvalic.
 O texto promete só o que o sistema faz: a data fatal é sempre confirmada pelo advogado. Os textos jurídicos
 (`privacidade/` e `termos/`) **ainda não citam o omvaadv** e precisam de revisão por advogado antes de o produto sair do acesso antecipado.
