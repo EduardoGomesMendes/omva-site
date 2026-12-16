@@ -1211,8 +1211,15 @@ ol.passos { padding: 0; margin: 0; list-style: none; align-items: stretch; }
    Conversão: duas portas no hero, painel em grade (sem carrossel) e galeria
    ========================================================================== */
 .portas { gap: var(--space-4); }
-.portas > .produto-destaque { flex: 1 1 340px; min-width: 0; }
-.portas .botao { align-self: flex-start; }
+/* Os três cards têm sempre a mesma largura: lado a lado, ou um embaixo do outro. Com quebra automática, o que sobrava
+   para a segunda linha esticava e parecia mais importante que os outros. */
+.portas { flex-wrap: nowrap; }
+.portas > .produto-destaque { flex: 1 1 0; min-width: 0; }
+.portas .botao { align-self: flex-start; margin-top: auto; } /* botões na mesma altura, qualquer que seja o texto */
+@media (max-width: 899px) {
+  .portas { flex-direction: column; }
+  .portas > .produto-destaque { flex: 0 0 auto; }
+}
 
 /* O painel do omvazap deixou de ser carrossel: todas as telas à vista, sem depender de deslizar. */
 .carrossel--grade .carrossel__faixa {
