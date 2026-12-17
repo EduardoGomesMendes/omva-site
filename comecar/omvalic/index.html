@@ -80,7 +80,7 @@
     <div class="envoltorio">
       <div class="rodape__base">
         <p class="texto-apoio">OMVA ATENDIMENTO CONTINUO LTDA · CNPJ 69.724.570/0001-20<br>Avenida Cristóvão Colombo, 2144, sala 408 · Floresta · Porto Alegre/RS</p>
-        <p class="texto-apoio"><a href="/privacidade/">Privacidade</a> · <a href="/termos/">Termos de uso</a><br>© 2026 Omva</p>
+        <p class="texto-apoio"><a href="/privacidade/">Privacidade</a> · <a href="/termos/">Termos de uso</a> · <a href="#" id="preferencias-cookies">Cookies</a><br>© 2026 Omva</p>
       </div>
     </div>
   </footer>
@@ -109,10 +109,12 @@
         var url = 'https://wa.me/' + NUMERO + '?text=' + encodeURIComponent(linhas.join('\n'));
         // Avisa o contador anônimo (sem cookie) e abre o WhatsApp.
         try { if (navigator.sendBeacon) navigator.sendBeacon('https://omvalic.omva.com.br/api/m', JSON.stringify({ p: location.pathname, e: 'clique_whatsapp', o: (q.get('utm_source') || 'direto').toLowerCase().slice(0, 40) })); } catch (err) {}
-        window.location.href = url;
+        if (window.omvaLead) window.omvaLead(CODIGO, function () { window.location.href = url; });
+        else window.location.href = url;
       });
     })();
   </script>
   <script src="../../assets/js/omva.js" defer></script>
+  <script src="../../assets/js/pixel.js" defer></script>
 </body>
 </html>
