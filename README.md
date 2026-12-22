@@ -15,6 +15,7 @@ abrir o `index.html` no navegador já mostra o site exatamente como ele fica no 
 ```
 index.html                      A Omva (a empresa: missão, visão, valores e a porta para os produtos)
 omvazap/index.html              página do omvazap (recursos, planos, segurança)
+treinamentos/index.html          vídeos de treinamento de cada produto (links do YouTube; sem embed, para manter o site sem cookies)
 duvidas/index.html              dúvidas dos produtos (omvazap, omvalic e omvaadv)
 vagas/index.html                página desativada: só redireciona para /omvazap/ (links antigos do Instagram)
 omvalic/index.html              página do segundo produto (licitações + resumo de edital por IA)
