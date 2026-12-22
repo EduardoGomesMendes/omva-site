@@ -1294,3 +1294,11 @@ ol.passos { padding: 0; margin: 0; list-style: none; align-items: stretch; }
   .botao--compacto { min-height: 44px; }
   .produto-destaque .destaque { display: inline-block; padding-block: 8px; }
 }
+
+/* Topo do omvalic e do omvaadv: o exemplo fica ao lado do texto em qualquer largura de computador/tablet
+   (antes caía para baixo do título em janelas abaixo de ~1100px). Só empilha no celular. */
+@media (min-width: 821px) {
+  .hero--vagas .hero__conteudo { flex-wrap: nowrap; gap: 40px; }
+  .hero--vagas .hero__texto { flex: 1 1 0; min-width: 0; max-width: 560px; }
+  .hero--vagas .hero__conteudo > div + div { flex: 0 1 440px; min-width: 0; }
+}
