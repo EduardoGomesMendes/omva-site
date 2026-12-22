@@ -68,7 +68,7 @@
 }
   </script>
 </head>
-<body>
+<body class="com-cta-fixo">
   <!-- ====================== Cabeçalho ====================== -->
   <header class="topo">
     <div class="envoltorio linha centro entre topo__interno gap-3">
@@ -128,6 +128,7 @@
             </div>
             <ul class="linha quebra confianca" aria-label="Garantias">
               <li class="confianca__item">7 dias de teste sem custo</li>
+              <li class="confianca__item">Planos a partir de R$ 97 por mês · <a class="destaque" href="#planos">ver os planos</a></li>
               <li class="confianca__item">No número que você já usa</li>
               <li class="confianca__item">Sem fidelidade</li>
               <li class="confianca__item">API oficial da Meta a partir do Profissional</li>
@@ -419,6 +420,18 @@
         <p class="texto-apoio">Telas ilustrativas, com nomes e valores de exemplo.</p>
       </div>
     </section>
+
+    <!-- Treinamentos em vídeo (playlist do canal da Omva no YouTube): logo depois de ver o sistema por dentro. -->
+    <section class="secao" style="padding-block:40px" id="treinamentos">
+      <div class="envoltorio linha centro entre gap-3 quebra">
+        <div class="pilha gap-1" style="max-width:640px">
+          <h2 class="titulo-card">Veja o omvazap funcionando em poucos minutos</h2>
+          <p class="texto suave">Vídeos curtos, um assunto por vez, para conhecer cada parte do sistema antes de testar.</p>
+        </div>
+        <a class="botao botao--secundario" href="/treinamentos/#omvazap">Assistir aos vídeos de treinamento</a>
+      </div>
+    </section>
+
 
     <!-- ====================== Planos ====================== -->
     <section class="secao secao--alt" id="planos">
@@ -930,47 +943,8 @@
       </div>
     </section>
 
-    <!-- ====================== Como funciona ====================== -->
-    <section class="secao secao--alt" id="como-funciona">
-      <div class="envoltorio pilha gap-5">
-
-        <div class="pilha gap-3 cabecalho-secao">
-          <p class="olho">Como funciona</p>
-          <h2 class="titulo-secao">Três passos, e o resto acontece sozinho</h2>
-        </div>
-
-        <div class="linha cards quebra">
-          <article class="card card--limpo pilha gap-2">
-            <span class="numero">01</span>
-            <h3 class="titulo-card">O cliente chama no WhatsApp</h3>
-            <p class="texto suave">
-              O mesmo número que você já usa e já divulga. Nada muda para quem está do outro lado.
-            </p>
-          </article>
-
-          <article class="card card--limpo pilha gap-2">
-            <span class="numero">02</span>
-            <h3 class="titulo-card">O atendente conversa e entende</h3>
-            <p class="texto suave">
-              Pergunta uma coisa de cada vez, como gente. Descobre o que a pessoa precisa e o que
-              você definiu que precisa saber para atendê-la bem.
-            </p>
-          </article>
-
-          <article class="card card--limpo pilha gap-2">
-            <span class="numero">03</span>
-            <h3 class="titulo-card">Você abre o painel e o trabalho está feito</h3>
-            <p class="texto suave">
-              O card está lá, preenchido, na fase certa, com a conversa inteira, o histórico de
-              tudo que aconteceu e a próxima reunião já na agenda.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- ====================== Do teste à assinatura ====================== -->
-    <section class="secao" id="comecar">
+    <section class="secao secao--alt" id="comecar">
       <div class="envoltorio pilha gap-5">
 
         <div class="pilha gap-3 cabecalho-secao">
@@ -1089,17 +1063,6 @@
       </div>
     </section>
 
-      <!-- Treinamentos em vídeo (playlist do canal da Omva no YouTube). -->
-    <section class="secao secao--alt" style="padding-block:40px" id="treinamentos">
-      <div class="envoltorio linha centro entre gap-3 quebra">
-        <div class="pilha gap-1" style="max-width:640px">
-          <h2 class="titulo-card">Treinamentos em vídeo do omvazap</h2>
-          <p class="texto suave">Vídeos curtos, um assunto por vez, para aprender a usar cada parte do sistema.</p>
-        </div>
-        <a class="botao botao--secundario" href="/treinamentos/#omvazap">Ver os vídeos</a>
-      </div>
-    </section>
-
   </main>
 
   <!-- Botão flutuante: o mesmo caminho de conversão, sempre à mão enquanto rola a página. -->
@@ -1108,6 +1071,11 @@
       <path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.83 14.24c-.25.7-1.24 1.28-1.98 1.44-.53.11-1.22.2-3.53-.76-2.96-1.22-4.87-4.22-5.02-4.42-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.53.25.6.85 2.08.92 2.23.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.4-.44.53-.15.15-.3.32-.13.62.17.3.75 1.25 1.62 2.02 1.12.99 2.06 1.3 2.36 1.45.3.15.48.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.68-.15.28.1 1.78.84 2.08.99.3.15.5.22.58.35.07.13.07.75-.18 1.45Z"/>
     </svg>
   </a>
+
+  <!-- Barra fixa no celular: o caminho de conversão nunca sai da tela. -->
+  <div class="cta-fixo">
+    <a class="botao botao--principal botao--grande" href="https://omvazap.omva.com.br/cadastro/">Testar grátis por 7 dias</a>
+  </div>
 
   <!-- ====================== Rodapé ====================== -->
   <footer class="rodape">
